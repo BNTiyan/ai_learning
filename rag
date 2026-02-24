@@ -1,0 +1,77 @@
+1️⃣ Standard RAG
+Basic retrieval + generation.
+Best for: Simple Q&A, lightweight assistants.
+
+
+2️⃣ Agentic RAG
+Agents plan retrieval, call tools, and refine context dynamically.
+Best for: Research assistants, multi-step tasks.
+
+
+3️⃣ Graph RAG
+Turns data into a graph and retrieves through relationships instead of pure similarity.
+Best for: Medical, legal, engineering reasoning.
+
+
+4️⃣ Modular RAG
+Retrieval is broken into independent plug-and-play components.
+Best for: Enterprise apps with complex pipelines.
+
+
+5️⃣ Memory-Augmented RAG
+Adds long-term recall for personalized or evolving sessions.
+Best for: Persistent chatbots, recommendation engines.
+
+
+6️⃣ Multi-Modal RAG
+Retrieves across text, images, audio, and more.
+Best for: Captioning, video assistants, multimodal search.
+
+7️⃣ Federated RAG
+Retrieves from decentralized data sources with strict privacy.
+Best for: Healthcare, finance, multi-org systems.
+
+
+8️⃣ Streaming RAG
+Works on real-time sources and delivers continuous updates.
+Best for: Event monitoring, real-time analytics.
+
+
+9️⃣ ODQA RAG
+Expands queries intelligently to pull from broad, open-domain sources.
+Best for: Search engines, knowledge-heavy assistants.
+
+
+🔟 Contextual Retrieval RAG
+Understands past conversations and adapts retrieval to user history.
+Best for: Support chatbots that need continuity.
+
+
+1️⃣1️⃣ Knowledge-Enhanced RAG
+Injects structured data: rules, ontologies, knowledge graphs.
+Best for: Education tools, domain-heavy copilots.
+
+
+1️⃣2️⃣ Domain-Specific RAG
+Optimized retrieval for a particular industry or dataset.
+Best for: Finance, legal, compliance assistants.
+
+
+1️⃣3️⃣ Hybrid RAG
+Combines dense, sparse, and lexical methods to improve relevance.
+Best for: Academic or scientific research.
+
+
+1️⃣4️⃣ Self-RAG
+The model evaluates its own output and decides what to retrieve.
+Best for: Content generation and long-form reasoning.
+
+
+1️⃣5️⃣ HyDE RAG
+Creates a “hypothetical document” before retrieval to boost accuracy.
+Best for: Regulatory, compliance, high-precision tasks.
+
+
+1️⃣6️⃣ Recursive / Multi-Step RAG
+Runs multiple rounds of retrieval + generation for deep reasoning.
+Best for: Complex workflows, multi-hop queries.
